@@ -19933,5 +19933,49 @@
     "id": 1790645,
     "name": "Amoy",
     "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 118.0819,
+      "lat": 24.4798
+    },
+    "weather": [
+      {
+        "id": 801,
+        "main": "Clouds",
+        "description": "few clouds",
+        "icon": "02n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 19.84,
+      "feels_like": 20.36,
+      "temp_min": 19.84,
+      "temp_max": 19.84,
+      "pressure": 1016,
+      "humidity": 95,
+      "sea_level": 1016,
+      "grnd_level": 1013
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 0.84,
+      "deg": 323,
+      "gust": 0.93
+    },
+    "clouds": {
+      "all": 23
+    },
+    "dt": 1797167545,
+    "sys": {
+      "country": "CN",
+      "sunrise": 1797115351,
+      "sunset": 1797153655
+    },
+    "timezone": 28800,
+    "id": 1790645,
+    "name": "Amoy",
+    "cod": 200
   }
 ]
